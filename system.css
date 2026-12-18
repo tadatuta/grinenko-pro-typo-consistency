@@ -1,0 +1,247 @@
+/* Типографика grinenko.pro. Подключите Manrope к странице, затем добавьте
+   .type к контейнеру и .type--… к тексту. .type--partner включает Inter.
+   Цвет действия и фона задаёт компонент. */
+.type {
+  --type-unit: 1vw;
+  --type-body: 1.0625rem;
+  --type-heading: 650;
+  --type-label: 750;
+  --type-ink: #e6e8f0;
+  --type-copy: #cdd0db;
+  --type-secondary: #a8acbd;
+  --type-quiet: #9096ae;
+  --type-accent: var(--section-accent, #00fa9a);
+  --type-measure: 42.5rem;
+  --type-gutter: 1.75rem;
+  --type-display: clamp(2rem, 10.5 * var(--type-unit), 5.5rem);
+  --type-article-small: clamp(1.625rem, 8 * var(--type-unit), 2.5rem);
+  --type-article-wide: clamp(2.5rem, 4.75 * var(--type-unit), 4rem);
+  --type-article: var(--type-article-small);
+  --type-section: clamp(1.875rem, 5 * var(--type-unit), 4rem);
+  --type-subheading: clamp(1.5rem, 3 * var(--type-unit), 2.25rem);
+  --type-card: clamp(1.375rem, 2.4 * var(--type-unit), 2rem);
+  --type-lead: clamp(1.125rem, 1.6 * var(--type-unit), 1.375rem);
+  --type-minor: clamp(1.125rem, 1.8 * var(--type-unit), 1.5rem);
+  --type-ui: 0.875rem;
+  --type-caption: 0.8125rem;
+  font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  font-size: var(--type-body);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--type-ink);
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 761px) {
+  .type {
+    --type-article: var(--type-article-wide);
+  }
+}
+
+@media (max-width: 760px) {
+  .type {
+    --type-body: 1rem;
+    --type-gutter: 1.125rem;
+  }
+}
+
+.type--partner {
+  --type-display: clamp(1.75rem, 8.75 * var(--type-unit), 4.5rem);
+  --type-ink: #141514;
+  --type-copy: #141514;
+  --type-secondary: #484946;
+  --type-quiet: #575854;
+  --type-heading: 700;
+  --type-label: 700;
+  --type-accent: #12574b;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.type--display,
+.type--section,
+.type--article,
+.type--subheading,
+.type--minor,
+.type--small-heading,
+.type--card {
+  font-weight: var(--type-heading);
+  text-wrap: balance;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.type--display {
+  font-size: var(--type-display);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+}
+
+.type--article,
+.type--section {
+  font-size: var(--type-article);
+  line-height: 1.09;
+  letter-spacing: -0.035em;
+}
+
+.type--section {
+  font-size: var(--type-section);
+}
+
+.type--subheading {
+  font-size: var(--type-subheading);
+}
+
+.type--card {
+  font-size: var(--type-card);
+  line-height: 1.16;
+}
+
+.type--minor {
+  font-size: var(--type-minor);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.type--small-heading {
+  font-size: 1.125rem;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+
+.type--lead {
+  font-size: var(--type-lead);
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--type-copy);
+}
+
+.type--body {
+  font-size: var(--type-body);
+  line-height: 1.65;
+  color: var(--type-copy);
+}
+
+.type--description,
+.type--chapter,
+.type--timestamp,
+.type--byline,
+.type--brand,
+.type--field {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.type--description,
+.type--chapter,
+.type--field::placeholder {
+  color: var(--type-secondary);
+  opacity: 1;
+}
+
+.type--brand,
+.type--byline,
+.type--inline-tag {
+  font-weight: var(--type-heading);
+}
+
+.type--action,
+.type--tag {
+  font-size: var(--type-ui);
+  line-height: 1.35;
+  font-weight: var(--type-heading);
+  text-decoration: none;
+}
+
+.type--tag,
+.type--note,
+.type--meta,
+.type--label {
+  font-size: var(--type-caption);
+  line-height: 1.45;
+}
+
+.type--note {
+  color: var(--type-quiet);
+}
+
+.type--label,
+.type--meta {
+  color: var(--type-accent);
+  font-weight: var(--type-heading);
+  letter-spacing: 0.02em;
+}
+
+.type--label {
+  font-weight: var(--type-label);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.type--chapter,
+.type--timestamp,
+.type--meta {
+  font-variant-numeric: tabular-nums;
+}
+
+.type--link,
+.type--timestamp,
+.type--inline-tag {
+  color: var(--type-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+.type--code {
+  font-family: ui-monospace, monospace;
+  font-size: 0.9em;
+}
+
+.type--strong {
+  font-weight: 700;
+}
+
+.type--strike {
+  text-decoration: line-through;
+}
+
+.type--emphasis {
+  font-style: italic;
+}
+
+.type--spoiler:not(:hover, :focus-visible, [aria-expanded='true']) {
+  background: rgba(168, 172, 189, 0.25);
+  color: transparent;
+}
+
+.type__reading {
+  max-inline-size: var(--type-measure);
+  min-inline-size: 0;
+}
+
+.type__reading :where(p, ul, ol, pre, blockquote) {
+  margin-block: 0 1em;
+}
+
+.type__reading :where(h2, h3, h4) {
+  margin-block: 1.5em 0.55em;
+}
+
+.type__reading :where(h1, h2, h3, h4):first-child {
+  margin-block-start: 0;
+}
+
+.type__reading--transcript p {
+  margin-block-end: 0.75em;
+}
+
+.type__reading pre {
+  overflow: auto;
+  overflow-wrap: normal;
+}
+
+.type__photo {
+  /* Подложка между фотографией и текстом */
+  background-color: rgba(9, 11, 24, 0.82);
+}
